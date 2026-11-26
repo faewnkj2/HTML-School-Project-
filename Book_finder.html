@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Finder | Readers' Recommended Books</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="book_finder.css">
+</head>
+<body>
+
+    <main class="finder-page">
+        <a href="index.html" class="back-link">← Back to home</a>
+
+        <header class="finder-header">
+            <h1>BOOK FINDER</h1>
+            <label for="options">Choose a category:</label>
+            <select id="options" name="options">
+                <option value="">-- Select --</option>
+                <option value="Philosophy">Philosophy</option>
+                <option value="Self-improvement">Self-improvement</option>
+                <option value="Human Psychology">Human Psychology</option>
+            </select>
+        </header>
+
+        <section id="book-list" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Book covers belong to their owners.</p>
+    </footer>
+
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="book_finder.js"></script>
+    <script src="reveal.js"></script>
+</body>
+</html>
